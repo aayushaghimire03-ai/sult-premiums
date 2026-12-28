@@ -1,0 +1,6 @@
+pandas
+numpy
+openxml
+streamlit
+plotly
+sqlite3
